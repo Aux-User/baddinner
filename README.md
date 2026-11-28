@@ -41,7 +41,7 @@ Featuring branching choices, dice-based combat and multiple possible outcomes, B
 
 A glimpse of the combat system in action.
 
-
+![combat](combat.png)
 
 ## Getting Started
 
@@ -71,3 +71,7 @@ The SHA-256 hash below is provided as a reference to verify the integrity of the
 `5535274ABEAD8EA1533AD3DDDD16BCB26434684EE6FD20B6BA182DA0BAD8C3E0`
 
 The hash is also included in the distributed ZIP's README for comparison.
+
+## Credits
+
+Game icon by Febrian Hidayat from [Flaticon](https://www.flaticon.com/free-icons/steak).
